@@ -10,8 +10,7 @@ Une entreprise utilise Odoo pour gérer :
 Votre mission consiste à réaliser **2 sujets parmi les 3 proposés**.
 
 Les modules doivent être compatibles avec :
-- Odoo 14
-- Community ou Enterprise
+- Odoo 14 Enterprise
 
 ---
 
